@@ -2,7 +2,7 @@
 
 Third-year Digital Technology and Integrated Innovation student at King Mongkut's Institute of Technology Ladkrabang (KMITL), interested in Data Science and Data Engineering.
 
-I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and database design and querying to real-world projects. I am looking for a Data Science or Data Engineering internship starting May 2027.
+I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and database design and querying to real-world projects. I am looking for a Data Science or Data Engineering internship starting in May 2027.
 
 ## Skills
 
@@ -38,7 +38,7 @@ I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and
 
 - Proposed the project concept.
 - Gathered and cleaned menu and ingredient data with teammates.
-- Co-wrote Cypher queries for the Neo4j graph (735 nodes, 2,500 relationships).
+- Co-wrote Cypher queries for the Neo4j graph (731 nodes, 3,093 relationships).
 - Project finding: a relational database was faster for simple queries, while Neo4j suited complex relationships.
 
 **Technologies:** Neo4j, Cypher, SQL
