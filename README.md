@@ -15,7 +15,7 @@ I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and
 ### 🏃 Human Activity Recognition (2026)
 *Smartphone sensor-based activity classification · Team project (3 members)*
 
-- Analyzed the public UCI HAR dataset to classify six human activities from smartphone sensor data.
+- As a team,nalyzed the public UCI HAR dataset to classify six human activities from smartphone sensor data.
 - Wrote the Python code and selected four models to compare: Logistic Regression, SVM, Random Forest, and 1D-CNN.
 - Evaluated the models on unseen participants to assess generalization.
 
@@ -25,7 +25,7 @@ I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and
 ### 🩸 HemoGrade AI (2026)
 *AI-assisted grading of red blood cell agglutination from Gel Cards · Team project (5 members)*
 
-- Collected real-world Gel Card images on-site at the National Blood Centre, Thai Red Cross Society.
+- Co-collected real-world Gel Card images on-site at the National Blood Centre, Thai Red Cross Society.
 - Cropped the images into standardized single-tube samples.
 - Cross-checked data labels for a ResNet50 transfer learning model that classifies six grades.
 - Contributed to model evaluation and error analysis.
