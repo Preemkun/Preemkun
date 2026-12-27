@@ -52,6 +52,7 @@ I aim to apply my knowledge of Python, SQL, data analysis, machine learning, and
 - Migrated the database from DuckDB to SQLite to support the required SQL operations.
 
 **Technologies:** Python, SQLite, DuckDB, SQL
+🔗 [Case_Study](https://github.com/Preemkun/Facial-Database-Case-Study-.git)
 🔒 Original face images and personal information are not publicly shared.
 
 ## Contact
